@@ -21,6 +21,23 @@ public class Vehiculo{
         totalVehiculos++;
     }
 
+ //getters
+    public String getMarca() {
+    return marca;
+    }
+
+    public String getModelo() {
+      return modelo;
+    }
+
+    public int getAnio() {
+      return anio;
+    }
+
+    public double getPrecio() {
+      return precio;}
+
+
     //metodo para mostrar info
      public void mostrarInfo(){
         System.out.println("Marca: " + marca);
@@ -28,13 +45,15 @@ public class Vehiculo{
         System.out.println("Año: " + anio);
         System.out.println("Precio: " + precio);
     }
+//metodo para mostrar que vehiculo esta encendido
+    public void encender(){
+        System.out.println("El vehículo " + marca + " ha sido encendido");
+    }
 
-
-
-
-
-
-
-
+    //metodo para aplicar descuento
+    public void aplicarDescuento(){
+        newprecio = precio*0.90;
+        System.out.println("El nuevo precio es de: "+newprecio);
+    }
 
 }
